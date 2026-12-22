@@ -137,7 +137,7 @@ This milestone marks the culmination of years of research, learning, and perseve
 </figure>
 
 <figure>
-  <img src="/markdown_files/blogs/images/manisha.png" alt="Congratulations from Manisha" style="width:100%; max-width:700px;">
+  <img src="/markdown_files/blogs/images/Manisha.png" alt="Congratulations from Manisha" style="width:100%; max-width:700px;">
   <figcaption>Congratulations from Manisha.</figcaption>
 </figure>
 
